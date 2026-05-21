@@ -1,0 +1,9 @@
+{
+  "name": "azure-devops-toolkit",
+  "version": "0.1.0",
+  "description": "A complete Azure DevOps toolkit covering infrastructure, CI/CD pipelines, PowerShell automation, data services, monitoring, security, networking, and high availability — matching a senior DevOps Engineer role.",
+  "author": {
+    "name": "Sai"
+  },
+  "keywords": ["azure", "devops", "ci-cd", "infrastructure", "powershell", "arm-templates", "azure-devops"]
+}
